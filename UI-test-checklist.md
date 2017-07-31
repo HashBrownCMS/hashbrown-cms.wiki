@@ -222,6 +222,13 @@ In short, there should be a check mark by every bullet point by the end of the t
 - Can edit template and save it
 
 ## Connections
+### Publishing
+- Can publish Content with every Connection type
+- Can unpublish Content with every Connection type
+- Can preview Content with every Connection type
+- Can see and edit Templates with every Connection type
+- Can see and edit Media with every Connection type
+
 ### Navbar
 - Can create new Connection
 - Can copy Connection id
