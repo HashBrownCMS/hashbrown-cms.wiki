@@ -2,8 +2,8 @@ These UI tests should be performed before every stable release.
 In short, there should be a check mark by every bullet point by the end of the test.
 
 # Login
-- Logging in
-- Upon first time setup, a user can create an admin account
+- [x] Logging in
+- [ ] Upon first time setup, a user can create an admin account
 - Upon invited, the user can create their account
   - If invite is expired, a message appears
 
