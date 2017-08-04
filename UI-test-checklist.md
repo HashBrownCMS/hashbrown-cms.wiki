@@ -8,6 +8,8 @@ In short, there should be a check mark by every bullet point by the end of the t
   - If invite is expired, a message appears
 
 # Dashboard
+- Can log out
+
 ## Projects
 - Admin related content appears
 - Can delete a project
