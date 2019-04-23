@@ -16,6 +16,7 @@ Properties that are unique to Content Schemas:
 ## Field Schema
 
 A Field Schema is used for defining fields within a Content node.
+
 Properties that are unique to Field Scemas:
 
 - Field editor for editing the value of the field
