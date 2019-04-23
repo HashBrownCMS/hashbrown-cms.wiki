@@ -35,4 +35,12 @@ $ use 876123hgj1376 $ db.copyDatabase("876123hgj1376", "hb_876123hgj1376", "loca
 MongoDB options
 ```
  
+## Environment variables
+
+To override any of the above mentioned config parameters, they can be specified as environment variables, like so:
+
+```
+$ MONGODB_HOST="mongo.myserver.com" node hashbrown.js
+```
+
 More information on the available options for MongoDB can be found [here](https://docs.mongodb.com/manual/reference/connection-string/#connections-connection-options)
