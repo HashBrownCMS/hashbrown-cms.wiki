@@ -2,11 +2,13 @@
 
 The recommended structure is this:
 
+```
 /plugins
     /my-plugin
         /index.js
         /server/MyServerCode.js
         /client/MyClientCode.js
+```
 
 ## Server: Endpoint
 Here is an example of a server side endpoint:
