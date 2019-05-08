@@ -27,11 +27,18 @@ If you're adding a prefix to an existing HashBrown instance, you need to move yo
 ```
 $ mongo
 
-$ use users $ db.copyDatabase("users", "hb_users", "localhost") $ db.dropDatabase()
+$ use users
+$ db.copyDatabase("users", "hb_users", "localhost")
+$ db.dropDatabase()
 
-$ use schedule $ db.copyDatabase("schedule", "hb_schedule", "localhost") $ db.dropDatabase()
+$ use schedule
+$ db.copyDatabase("schedule", "hb_schedule", "localhost")
+$ db.dropDatabase()
 
-$ use 876123hgj1376 $ db.copyDatabase("876123hgj1376", "hb_876123hgj1376", "localhost") $ db.dropDatabase()
+$ use 876123hgj1376
+$ db.copyDatabase("876123hgj1376", "hb_876123hgj1376", "localhost")
+$ db.dropDatabase()
+
 MongoDB options
 ```
  
