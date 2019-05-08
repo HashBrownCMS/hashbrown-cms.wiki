@@ -38,11 +38,9 @@ $ db.dropDatabase()
 $ use 876123hgj1376
 $ db.copyDatabase("876123hgj1376", "hb_876123hgj1376", "localhost")
 $ db.dropDatabase()
-
-MongoDB options
 ```
- 
-## Environment variables
+
+## MongoDB options as environment variables
 
 To override any of the above mentioned config parameters, they can be specified as environment variables, like so:
 
