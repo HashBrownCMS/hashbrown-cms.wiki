@@ -1,1 +1,3 @@
-Welcome to the hashbrown-cms wiki!
+Welcome to the HashBrown CMS wiki!
+
+Pick a page in the sidebar to continue
